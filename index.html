@@ -1,0 +1,261 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aryan Jain - Portfolio</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div id="home">
+
+            <div class="profile_name">
+                Aryan Jain
+
+                <div class="contact_info">
+                    <img src="html_finalprojimages/envelope.png" alt="Email">
+                    aryanjain.dev@gmail.com
+                </div>
+
+                <div class="contact_info">
+                    <img src="html_finalprojimages/phone.png" alt="Phone">
+                    +91 9876543210
+                </div>
+            </div>
+
+            <div class="topdiv">
+                <a class="topmenu" href="#about-me">About Me</a>
+                <a class="topmenu" href="#skills">Skills</a>
+                <a class="topmenu" href="#projects">Projects</a>
+                <a class="topmenu" href="#recommendations">Recommendations</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- About Me -->
+    <section id="about-me" class="container">
+
+        <div>
+            <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"
+                 class="profile_image"
+                 alt="Developer Illustration">
+        </div>
+
+        <div>
+            <h1>
+                Hi, I'm Aryan Jain!
+                <img src="html_finalprojimages/waving-hand.png" width="60" alt="Wave">
+            </h1>
+
+            <p>
+                I am an aspiring full-stack developer and a recent B.Tech graduate with
+                hands-on experience in web development, JavaScript, Python, and backend
+                technologies.
+
+                I have built projects involving both frontend and backend development,
+                with a strong interest in AI engineering, scalable applications, and
+                modern software systems.
+
+                I am actively strengthening my skills in full-stack development,
+                data structures and algorithms, and AI-related technologies through
+                practical projects and continuous learning.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+
+        <h2>Skills</h2>
+
+        <div class="all_skills">
+
+            <div class="skill">
+                <img src="html_finalprojimages/html5.png" alt="HTML">
+                <h6>HTML</h6>
+                <p>2 years experience</p>
+            </div>
+
+            <div class="skill">
+                <img src="html_finalprojimages/js.jpeg" alt="JavaScript">
+                <h6>JavaScript</h6>
+                <p>2 years experience</p>
+            </div>
+
+            <div class="skill">
+                <img src="html_finalprojimages/CSS3.png" alt="CSS">
+                <h6>CSS</h6>
+                <p>2 years experience</p>
+            </div>
+
+            <div class="skill">
+                <img src="html_finalprojimages/java.png" alt="Java">
+                <h6>Java</h6>
+                <p>1 year experience</p>
+            </div>
+
+            <div class="skill">
+                <img src="html_finalprojimages/node.png" alt="Node.js">
+                <h6>Node.js</h6>
+                <p>1 year experience</p>
+            </div>
+
+            <div class="skill">
+                <img src="html_finalprojimages/react.png" alt="React">
+                <h6>React</h6>
+                <p>1 year experience</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="projects">
+
+        <h2>Projects</h2>
+
+        <div id="projects-container" class="projects-container">
+
+            <div class="project-card">
+                <h3>AI Chatbot</h3>
+                <ul>
+                    <li>
+                        Developed an AI chatbot using JavaScript and IBM Watson Assistant
+                        integrated into a responsive website.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <h3>Sentiment Analysis App</h3>
+                <ul>
+                    <li>
+                        Built a sentiment analysis application using Python and Natural
+                        Language Processing techniques for product reviews.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <h3>Fashion E-Commerce Website</h3>
+                <ul>
+                    <li>
+                        Created a responsive multi-page fashion shopping website with
+                        cart and payment gateway integration.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <h3>Task Manager Web App</h3>
+                <ul>
+                    <li>
+                        Developed a task management application using HTML, CSS,
+                        JavaScript and local storage functionality.
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Recommendations -->
+    <section id="recommendations">
+
+        <h2>Recommendations</h2>
+
+        <div class="all_recommendations" id="all_recommendations">
+
+            <div class="recommendation">
+                <span>&#8220;</span>
+                Aryan is a quick learner with excellent problem-solving skills and a
+                strong understanding of web development concepts.
+                <span>&#8221;</span>
+            </div>
+
+            <div class="recommendation">
+                <span>&#8220;</span>
+                He consistently works hard on projects and shows strong dedication
+                towards improving his technical skills.
+                <span>&#8221;</span>
+            </div>
+
+            <div class="recommendation">
+                <span>&#8220;</span>
+                Aryan has great potential as a full-stack developer and always brings
+                creativity and enthusiasm into his work.
+                <span>&#8221;</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Recommendation Form -->
+    <section id="contact">
+
+        <div class="flex_center">
+
+            <fieldset>
+
+                <legend class="introduction">Leave a Recommendation</legend>
+
+                <input type="text" placeholder="Name (Optional)">
+
+                <textarea id="new_recommendation"
+                          rows="10"
+                          placeholder="Message"></textarea>
+
+                <div class="flex_center">
+                    <button id="recommend_btn"
+                            onclick="addRecommendation()">
+                        Submit
+                    </button>
+                </div>
+
+            </fieldset>
+
+        </div>
+
+    </section>
+
+    <!-- Home Icon -->
+    <div class="iconbutton">
+
+        <a href="#home">
+            <img src="html_finalprojimages/home.png"
+                 width="35"
+                 alt="Home">
+        </a>
+
+    </div>
+
+    <!-- Popup -->
+    <div class="popup" id="popup">
+
+        <img src="html_finalprojimages/checkmark--outline.svg"
+             alt="Success">
+
+        <h3>
+            Recommendation added successfully!
+        </h3>
+
+        <button onclick="showPopup(false)">
+            Ok
+        </button>
+
+    </div>
+
+</body>
+
+</html>
